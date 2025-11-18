@@ -1,0 +1,11 @@
+// pages/_app.js
+import '../styles/globals.css'
+import Navbar from '../components/Navbar'
+import Script from 'next/script'
+
+export default function App({ Component, pageProps }){
+  return <>
+    <Navbar />
+    <Component {...pageProps} />
+  </>
+}
